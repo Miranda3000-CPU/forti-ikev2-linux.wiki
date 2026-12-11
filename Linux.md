@@ -2,6 +2,8 @@
 
 **Se já aparece “fortivpn” em Configurações → Rede**, o perfil já está cadastrado. Na janela de edição, a aba **WireGuard** mostra a chave privada mascarada, o MTU e o par local, normalmente `127.0.0.1:51820`. Se você fez alterações, clique em **Aplicar**; se apenas consultou o perfil, feche a janela. Na lista de conexões ou no menu de rede, **ligue o interruptor do perfil fortivpn**. Aplicar salva a configuração; a conexão começa ao ligar o perfil.
 
+![Editor WireGuard do GNOME com o perfil fortivpn e o endereço do par local](https://raw.githubusercontent.com/wiki/Miranda3000-CPU/forti-ikev2-linux/imagens/wireguard-gnome.png)
+
 **Em uma máquina nova:**
 
 1. [Conecte o FortiGate e baixe fortivpn.conf](https://github.com/Miranda3000-CPU/forti-ikev2-linux/wiki/Primeiros-passos).

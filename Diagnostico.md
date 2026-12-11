@@ -4,6 +4,8 @@
 2. Abra um serviço autorizado **na URL original**. Por exemplo, se sua rede usa esses endereços, abra `http://10.64.11.2/` e `https://10.64.10.1:6464/` em abas separadas. Cada serviço mantém seu IP, porta e login. `localhost:8080` é o endereço do painel de controle.
 3. Teste também um nome interno conhecido e um site público permitido pela organização. Uma página em cache não confirma que o túnel está ativo; faça uma nova requisição.
 
+![Login do dashboard FortiGate aberto pelo endereço interno 10.64.10.1 na porta 6464](https://raw.githubusercontent.com/wiki/Miranda3000-CPU/forti-ikev2-linux/imagens/dashboard-fortigate.png)
+
 | Sintoma | Próximo passo |
 | --- | --- |
 | O painel não abre | Inicie o Docker e execute `docker compose ps` na pasta do projeto. Os serviços `vpn` e `web` devem estar saudáveis. Confira `WEB_PORT` se a porta local foi personalizada. |
