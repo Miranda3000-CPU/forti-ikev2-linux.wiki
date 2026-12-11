@@ -1,3 +1,5 @@
+![FortiClient VPN Manager — IKEv2/IPsec em containers](https://raw.githubusercontent.com/Miranda3000-CPU/forti-ikev2-linux/main/docs/imagens/github-social-preview.jpg)
+
 # Guia do usuário
 
 Bem-vindo à wiki de [Miranda3000-CPU/forti-ikev2-linux](https://github.com/Miranda3000-CPU/forti-ikev2-linux). O container conecta ao FortiGate. Para que os programas do computador usem essa conexão, ative uma vez por sessão o perfil WireGuard local. A configuração inicial é feita com um arquivo gerado pelo painel.
